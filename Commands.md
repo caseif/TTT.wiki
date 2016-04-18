@@ -1,19 +1,21 @@
-# Command Documentation
+# Command Documentation (TTT v0.10)
 
 Below is a list of commands built into TTT as well as their descriptions.
 
 [Square brackets] represent required arguments, and {curly braces} represent optional arguments.
 
+All commands are executed by running `/ttt [command] {arguments}`.
+
 ---
 
 ### Arena-Related
 | Command | Description | Arguments |
-| --- | --- | --- |
+| --- | --- | --- | --- |
 | join | Adds player to a specified TTT round. | **[arena]** &mdash; The name of the arena to join. |
 | leave | Removes player from their current round. | None. |
-| carena | Initiates the arena creation wizard. | None. |
+| createarena | Initiates the arena creation wizard. | None. |
 | import | Imports a TTT map from a specified folder in the server's root directory. | **[world]** &mdash; The folder containing the world to be imported. |
-| rarena | Removes the given arena from TTT's registry. | **[arena]** &mdash; The name of the arena to remove. |
+| removearena | Removes the given arena from TTT's registry. | **[arena]** &mdash; The name of the arena to remove. |
 | listarenas | Lists available arenas. | None. |
 | addspawn | Adds the sender's or a specified location as a spawn to a specified arena. | **[arena]** &mdash; The arena to add a spawn point to.<br>**{[x] [y] [z]}** &mdash; The location of the new spawn point (coordinates only, world is inferred from the arena data). If this is omitted, the player's current location will be used instead. |
 | removespawn | Removes the sender's or a specified location or an index as a spawn from the specified arena. | **[arena]** &mdash; The arena to remove a spawn point from.<br>**{index}** &mdash; The internal index of the point to remove. If this is omitted, the plugin will attempt to remove the spawn point at the player's current location if it exists. |
