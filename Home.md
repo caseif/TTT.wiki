@@ -6,7 +6,7 @@ Inspired by the popular *Garry's Mod* gamemode *Trouble In Terrorist Town*, TTT 
 ## Like what I do? Buy me a coffee!
 I've developed the TTT plugin over the past 3+ years as a free (speech and beer) project. I'll never require payment in exchange for using it, but donations are of course greatly appreciated.
 
-[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fttt%2F&cn=Add+special+instructions+to+the+addon+author%28s%29&business=mproncace%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=http%3A%2F%2Fdev.bukkit.org%2Fbukkit-plugins%2Fttt%2F&lc=US&item_name=TTT+%28Trouble+In+Terrorist+Town%29+%28from+Bukkit.org%29&cmd=_donations&rm=1&no_shipping=1&currency_code=USD)
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?return=https%3A%2F%2Fgithub.com%2Fcaseif%2FTTT%2fwiki%2fHome%2F&business=mproncace%40gmail.com&bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&cancel_return=https%3A%2F%2Fgithub.com%2Fcaseif%2FTTT%2fwiki%2fHome%2F&lc=US&item_name=TTT+%28Trouble+In+Terrorist+Town%29+%28from+GitHub%29&cmd=_donations&rm=1&no_shipping=1&currency_code=USD)
 
 ## Getting Started
 To get started using TTT, have a look at the [official tutorial](http://dev.bukkit.org/bukkit-plugins/ttt/pages/tutorial/), as well as the additional wiki pages visible in the sidebar.
