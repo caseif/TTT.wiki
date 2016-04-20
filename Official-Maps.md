@@ -1,0 +1,2 @@
+# Maps
+Currently, several pre-built maps are available via my [MPT](http://dev.bukkit.org/bukkit-plugins/mpt/) repo. MPT is a package management system I designed to make downloading resources for servers easier. The maps are hosted on the official repository for the plugin. Alternatively, you may download them directly [here](http://mpt.caseif.net/content/).
