@@ -17,7 +17,7 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 | [0.1](#01) | [0.1.1](#011)
 
 ## 0.10.0
-TTT v0.10 introduces new features primarily designed to make the plugin more flexible in how it operates. This update is particularly targeted toward larger servers and in particular BungeeCord networks.
+TTT v0.10 "Bruno" introduces new features primarily designed to make the plugin more flexible in how it operates. This update is particularly targeted toward larger servers and in particular BungeeCord networks.
 
 ### New Features
 - Add option to configure plugin's operating mode
