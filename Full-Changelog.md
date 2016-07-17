@@ -393,16 +393,16 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 **New Features**
 
 - Implemented karma system
-- Karma system uses actual TTT algorithms to calculate karma rewards and penalties
-- Karma system allows for configurable variables in algorithms
+  - Uses actual TTT algorithms to calculate karma rewards and penalties
+  - Allows for configurable variables in algorithms
+  - Allows for players to be automatically kicked from rounds or banned from using the plugin (for a period of time or permanently)
+  - May or may not persist between player relogs and server reloads/restarts
+  - Players' karma is displayed next to their name on the scoreboard
 - Implemented damage reduction based on players' karma
-- Karma system allows for players to be automatically kicked from rounds or banned from using the plugin (for a period of time or permanently)
-- Karma may or may not persist between player relogs and server reloads/restarts
 - Added scoreboard for TTT rounds
-- Players' karma is displayed next to their name on the scoreboard
 - Alive players are bolded on scoreboard; MIA are non-formatted; dead have strikethrough
 - Traitors and Detectives have colored names on nametag and player list
-- Two default locale files are now created in `plugins/TTT/locales` (`template.properties` and `l33t.properties`)
+- Two default locale files are now created in `plugins/TTT/locales`
 - Added internal roRO locale
 - Added internal nbNO locale
 
