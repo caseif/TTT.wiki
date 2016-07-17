@@ -286,7 +286,7 @@ Version 0.7.0 introduces several new features and adds administrative functional
 
 **Note:** This version requires [MGLib v0.4.0](http://dev.bukkit.org/bukkit-plugins/mglib/files/7-mglib-v0-4-0/) or greater.
 
-**New Features**
+### New Features
 
 - Add `/ttt kick` command
 - Add `/ttt ban` command
@@ -304,12 +304,12 @@ Version 0.7.0 introduces several new features and adds administrative functional
 - Greatly improve config checker (config is no longer completely reset when the plugin updates)
 - Fully localize plugin in German, Spanish, and Korean
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fix ban evasion via username change
 - Fix all issues related to UUIDs (this does not apply to cracked servers, buy the game)
 
-**Internal Changes** (kind of boring, feel free to skip)
+### Internal Changes
 
 - Bump MGLib dependency version to 0.4.0
 - Build project with Gradle instead of Maven
@@ -330,7 +330,7 @@ Version 0.7.0 introduces several new features and adds administrative functional
 
 TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/bukkit-plugins/mglib), a powerful minigame library.
 
-**New Features**
+### New Features
 
 - Arenas may be created based on locations, rather than having to import an entire world
 - Arenas may have multiple spawn points
@@ -339,7 +339,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Add custom Metrics graph for MGLib version
 - Lobby signs now count up if time is unlimited
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fix incompatibility with MultiVerse
 - Fix karma clean bonus being improperly calculated
@@ -348,7 +348,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Fix bodies forming double chests
 - Fix a load of `NullPointerExceptions`
 
-**Internal Changes**
+### Internal Changes
 
 - Rebuild project to use MGLib instead of an integrated engine
 - Refactor permissions (old ones work, but are deprecated)
@@ -356,7 +356,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 
 ## 0.5-pre5
 
-**New Features**
+### New Features
 
 - Add lobby system
 - Lobby signs are protected from direct and indirect destruction
@@ -369,7 +369,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Add plPL locale
 - Add output to `/ttt ss` command
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fix "`IOException: String length longer than maximum allowed (X > 16)`"
 - Fix improper round conclusion on server reload/restart (before, players in rounds would lose their inventory and remain in the arena)
@@ -379,7 +379,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Fix `IllegalPluginAccessException` on disable
 - Fix `StringIndexOutOfBoundsException` when importing world
 
-**Internal Changes**
+### Internal Changes
 
 - Rebrand project to `TTT`
 - Load all config values on plugin enable so as not to continually reference it while running
@@ -390,7 +390,13 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 
 ## 0.4.1
 
-**New Features**
+### Bug Fixes
+
+- Fix catastrophic failure on round countdown
+
+## 0.4
+
+### New Features
 
 - Implemented karma system
   - Uses actual TTT algorithms to calculate karma rewards and penalties
@@ -406,7 +412,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Added internal roRO locale
 - Added internal nbNO locale
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fixed most bugs involving Detectives
 - Removed console spam regarding invalid locale in config
@@ -414,7 +420,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Fixed players being removed from rounds upon attempting to break the block beneath them (as a result of the last point)
 - Fixed `HangingEntities` (Paintings/Item Frames) being breakable by players in rounds
 
-**Internal Changes**
+### Internal Changes
 
 - Detectives are now internally assigned a role (this is why Detective-related bugs are fixed)
 - Optimized round resetting (read: Removed redundant code)
@@ -423,13 +429,13 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 
 ## 0.3
 
-**New Features**
+### New Features
 
 - Added subcommand aliases (first letter of subcommand)
 - Locales may be user-configured (create `xxYY.properties` file in `plugins\Trouble In Terrorist Town\locales` and set locale to `xxYY` in config
 - Added config option to disable verbose logging
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fixed offline server support
 - Fixed lots of `NullPointerExceptions`
@@ -439,7 +445,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Fixed entities targeting dead players (just in case)
 - Fixed AutoUpdate console spam when online host is not available
 
-**Internal Changes**
+### Internal Changes
 
 - Created new classes for listeners and managers (schedulers)
 - Listeners and managers are stored in separate classes
@@ -451,13 +457,13 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 
 ## 0.2
 
-**New Features**
+### New Features
 
 - Added Detectives
 - Added DNA Scanners (used by right-clicking bodies)
 - Added new locales
 
-**Bug Fixes**
+### Bug Fixes
 
 - Fixed armor not being removed upon joining match
 - Fixed inventory not being removed if `/ttt quit` is used
@@ -471,7 +477,7 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 - Fixed DNA scanner conflicting with Essentials
 - Disabled PMs for joined and dead players
 
-**Internal Changes**
+### Internal Changes
 
 - Modified config check
 
