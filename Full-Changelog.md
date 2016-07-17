@@ -425,13 +425,13 @@ TTT has been rebuilt from the ground up based on [MGLib](http://dev.bukkit.org/b
 
 **New Features**
 
-- Added BungeeCord support
 - Added subcommand aliases (first letter of subcommand)
 - Locales may be user-configured (create `xxYY.properties` file in `plugins\Trouble In Terrorist Town\locales` and set locale to `xxYY` in config
 - Added config option to disable verbose logging
 
 **Bug Fixes**
 
+- Fixed offline server support
 - Fixed lots of `NullPointerExceptions`
 - Fixed players being able to access ender chests while in TTT rounds
 - Fixed players being kicked from rounds for no reason
