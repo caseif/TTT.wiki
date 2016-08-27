@@ -5,7 +5,7 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 ## Table of Contents
 ||||||||||
 | :-: | :-: | --: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [0.10.0](#0100)
+| [0.10.0](#0100) | [0.10.1](#0101)
 | [0.9.0](#090) | [0.9.1](#091) | [0.9.2](#092) | [0.9.3](#093) | [0.9.4](#094) | [0.9.5](#095) | [0.9.6](#096)
 | [0.8.0](#080) | [0.8.1](#081) | [0.8.2](#082) | [0.8.3](#083) | [0.8.4](#084) | [0.8.5](#085) | [0.8.6](#086) | [0.8.7](#087) | [0.8.8](#088)
 | [0.7.0](#070) | [0.7.1](#071) | [0.7.2](#072) | [0.7.3](#073) | [0.7.4](#074)
@@ -15,6 +15,12 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 | [0.3](#03)
 | [0.2](#02)
 | [0.1](#01) | [0.1.1](#011)
+
+## 0.10.1
+TTT v0.10.1 packages [Rosetta v1.1.2](https://github.com/caseif/Rosetta/releases/tag/v1.1.2) to resolve a bug in the localization engine in Paper for 1.10.2.
+
+### Bugs Fixed
+- Fix localization engine sometimes throwing a `NullPointerException` on recent versions of Paper
 
 ## 0.10.0
 TTT v0.10 introduces new features primarily designed to make the plugin more flexible in how it operates. This update is especially targeted toward larger servers and in particular BungeeCord networks.
