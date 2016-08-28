@@ -14,8 +14,8 @@ A single round exists on the server at all times. Players will automatically be 
 ### Arena Cycling
 Optionally, in dedicated mode, the arena will automatically change every *n* rounds or minutes. This is controlled via the `map-cycle-round-limit` and `map-cycle-time-limit` config keys. You may also configure how it selects the next arena, as explained below.
 
-#### Shuffle Modes
-The arena shuffle mode may be configured via the `map-cycle-mode` config key. The available modes are listed below.
+#### Cycle Modes
+The arena cycle mode may be configured via the `map-cycle-mode` config key. The available modes are listed below.
 
 **shuffle** &mdash; Arenas will be selected in a fixed order determined by performing a random shuffle upon the arena list. This order may change between restarts.  
 
