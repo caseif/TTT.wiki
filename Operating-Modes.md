@@ -16,8 +16,11 @@ Optionally, in dedicated mode, the arena will automatically change every *n* rou
 
 #### Shuffle Modes
 The arena shuffle mode may be configured via the `map-cycle-mode` config key. The available modes are listed below.
+
 **shuffle** &mdash; Arenas will be selected in a fixed order determined by performing a random shuffle upon the arena list. This order may change between restarts.  
+
 **sequential** &mdash; Arenas will be selected in a fixed order determined by the engine.  
+
 **random** &mdash; Arenas will be selected completely randomly.
 
 ### Dedicated Mode on Bungee Networks
