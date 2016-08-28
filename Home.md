@@ -15,7 +15,7 @@ To get started using TTT, have a look at the [official tutorial](http://dev.bukk
 
 If you encounter a bug in the plugin, please take a moment to go through the bug report checklist first:
 - [ ] Are you on the latest release of the plugin?
-- [ ] Does the bug not yet have [an associated issue](https://github.com/caseif/TTT/issues)?
+- [ ] Have you verified the bug does not yet have [an associated issue](https://github.com/caseif/TTT/issues)?
 
 If your bug meets these criteria, [create a new issue](https://github.com/caseif/TTT/issues/new) explaining the bug in detail and the steps taken to reproduce it. Please include an error log (if applicable), as I generally can't do much without it.
 
