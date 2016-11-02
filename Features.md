@@ -10,6 +10,8 @@ Below is a non-exhaustive list of features offered by the plugin.
 - Fully-featured lobby system, allowing for automated minigame servers
 - Arenas may be created via the arena creation wizard, or imported from a world
 - Titles are sent to players on round start and end
+- "Haste mode" similar to original gamemode
+  - Starting time is less than normal, but time is added for each player the traitors kill
 
 ## Spectators
 - Spectator system on death
