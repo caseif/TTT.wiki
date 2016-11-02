@@ -1,4 +1,4 @@
-# Feature Documentation (TTT v0.10)
+# Feature Documentation (TTT v0.11)
 
 Below is a non-exhaustive list of features offered by the plugin.
 
