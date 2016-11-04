@@ -17,7 +17,6 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 | [0.2](#02)
 | [0.1](#01) | [0.1.1](#011)
 
-## 0.11.0
 TTT v0.11 introduces a new "haste mode" designed to put pressure on traitors and keep the game more interesting. It also adds long-requested configurable event-based commands and resolves several bugs (some introduced by 0.10, some longer-standing).
 
 **Note:** TTT v0.11 drops support for all 1.7.x versions of Bukkit. TTT v0.12 will drop support for all Bukkit versions prior to 1.8.8. It is recommended that you upgrade as soon as possible if you are on an older version.
@@ -33,11 +32,14 @@ TTT v0.11 introduces a new "haste mode" designed to put pressure on traitors and
 - Send victory title at start of cooldown period (instead of after)
 
 ### Bug Fixes
-- Fix conflict involving dead/spectator prefixes with chat-modifying plugins
-- Fix exception and failure to create body if player dies out of arena bounds
+#### From 0.10
 - Fix karma not being properly applied to all players on round end
-- Fix karma reward/penalty calculation to match original gamemode
 - Fix victory titles not always being sent
+
+#### Pre-0.10
+- Fix conflict between dead/spectator prefixes and chat-modifying plugins
+- Fix exception and failure to create body if player dies out of arena bounds
+- Fix karma reward/penalty calculation to match original gamemode
 - Fix incorrect error messages for `roles` command
 - Minor text fixes
 
