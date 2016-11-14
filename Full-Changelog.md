@@ -5,7 +5,7 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 ## Table of Contents
 ||||||||||
 | :-: | :-: | :--: | :-: | :-: | :-: | :-: | :-: | :-: |
-| [0.11.0](#0110)
+| [0.11.0](#0110) | [0.11.1](#0111)
 | [0.10.0](#0100) | [0.10.1](#0101) | [0.10.2](#0102) | [0.10.3](#0103)
 | [0.9.0](#090) | [0.9.1](#091) | [0.9.2](#092) | [0.9.3](#093) | [0.9.4](#094) | [0.9.5](#095) | [0.9.6](#096)
 | [0.8.0](#080) | [0.8.1](#081) | [0.8.2](#082) | [0.8.3](#083) | [0.8.4](#084) | [0.8.5](#085) | [0.8.6](#086) | [0.8.7](#087) | [0.8.8](#088)
@@ -17,6 +17,10 @@ Below is a list of all changelogs for the project, starting with version 0.1 and
 | [0.2](#02)
 | [0.1](#01) | [0.1.1](#011)
 
+## 0.11.1
+This release resolves a bug in which innocents would erroneously lose karma for killing traitors.
+
+## 0.11.0
 TTT v0.11 introduces a new "haste mode" designed to put pressure on traitors and keep the game more interesting. It also adds long-requested configurable event-based commands and resolves several bugs (some introduced by 0.10, some longer-standing).
 
 **Note:** TTT v0.11 drops support for all 1.7.x versions of Bukkit. TTT v0.12 will drop support for all Bukkit versions prior to 1.8.8. It is recommended that you upgrade as soon as possible if you are on an older version.
