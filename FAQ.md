@@ -1,4 +1,3 @@
-# FAQ
 This page attempts to answer questions regarding the plugin which I receive most frequently.
 
 ## Why won't any commands work?
