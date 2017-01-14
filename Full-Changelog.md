@@ -1,6 +1,6 @@
 # Full Changelog
 
-Below is a list of all changelogs for the project, starting with version 0.1 and progressing to version 0.10.0.
+Below is a list of all changelogs for the project, starting with version 0.1 and progressing to version 0.11.1.
 
 ## Table of Contents
 ||||||||||
