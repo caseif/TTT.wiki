@@ -9,7 +9,7 @@ See [the issue tracker](https://github.com/caseif/TTT/issues), which has all cur
 Also, note that while I try to avoid deferring issues once they've been assigned to a milestone, it does occasionally happen to allow me to get other features into release more quickly, so these goals are not necessarily set in stone.
 
 ## When will the next version be out?
-Because I work on TTT in my spare time, it's tough to give a concrete ETA on when the next version will be ready. I currently expect to have version 0.12 ready by April of 2017 (though this is *highly* subject to change).
+Because I work on TTT in my spare time, it's tough to give a concrete ETA on when the next version will be ready. I currently expect to have version 0.12 ready by ~~March~~ ~~April~~ ??? of ~~2017~~ ??? (though this is *highly* subject to change).
 
 ## Okay, when will version *X* be out?
 I can't say. I only really have a reliable ETA for the immediate next version.
