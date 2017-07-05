@@ -11,6 +11,8 @@ Also, note that while I try to avoid deferring issues once they've been assigned
 ## When will the next version be out?
 Because I work on TTT in my spare time, it's tough to give a concrete ETA on when the next version will be ready. I currently expect to have version 0.12 ready by ~~March~~ ~~April~~ ??? of ~~2017~~ ??? (though this is *highly* subject to change).
 
+I'll be honest, I may abandon this project. I'm currently debating finishing up a couple more long-standing feature requests before that happens. I'll keep this space updated on that.
+
 ## Okay, when will version *X* be out?
 I can't say. I only really have a reliable ETA for the immediate next version.
 
