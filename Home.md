@@ -15,7 +15,7 @@ If your bug meets these criteria, [create a new issue](https://github.com/caseif
 ## I have a question!
 Check [the FAQ](https://github.com/caseif/TTT/wiki/FAQ) first to see if your question is addressed there. If not, the preferred mode of communication for non-bug reports/feature requests is through [the project's SpigotMC post](https://www.spigotmc.org/threads/ttt.52854/).
 
-## External links
+## External Links
 - [Continuous Integration](https://ci.caseif.net/job/TTT)
   - Note: builds from the `develop` branch often go untested and may contain some nasty bugs depending on the current stage of development.
 - [BukkitDev project](https://dev.bukkit.org/bukkit-plugins/ttt)
