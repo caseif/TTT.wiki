@@ -3,7 +3,7 @@
 Inspired by the popular *Garry's Mod* gamemode *Trouble In Terrorist Town*, TTT attempts to emulate the game in *Minecraft*. At the start of a round, players are assigned a role: Innocent, or Traitor. It is the job of each group to eliminate the other. While the traitors are outnumbered, they have the advantage of knowing the role of all players. It will be up to the Innocents to decide who should live, and who's a traitor.
 
 ## Getting Started
-To get started using TTT, have a look at the [official tutorial](http://dev.bukkit.org/bukkit-plugins/ttt/pages/tutorial/), as well as the additional wiki pages visible in the sidebar.
+To get started using TTT, have a look at the [official tutorial](https://github.com/caseif/TTT/wiki/Tutorial), as well as the additional wiki pages visible in the sidebar.
 
 ## Help, it's broken!
 If you encounter a bug in the plugin, please take a moment to go through the bug report checklist first:
